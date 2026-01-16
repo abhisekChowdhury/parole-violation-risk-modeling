@@ -40,7 +40,7 @@ in criminal justice and public policy settings.
 ```bash
 pip install pandas numpy statsmodels scikit-learn matplotlib
 jupyter notebook
-
+```
 ## Case Attribution
 
 This project is based on the case “Predicting Parole Violators”
